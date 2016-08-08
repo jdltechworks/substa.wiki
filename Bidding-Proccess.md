@@ -9,7 +9,7 @@
 1. If the winner is a scammer 1.) re post your item or 2.) score the winner's trust ratings 
 1. The site will consider the transaction to be successful if you dont report the winner
 
-# Buyer/Bidder Process"
+# Buyer/Bidder Process
 1. Bid on an item
 1. You can either 1.) bid higher or if you have a high trust rating 2.) bid lower but add some comments like "duul rata og balay bai"
 1. You will be notified every time a higher bid is made.
