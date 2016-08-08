@@ -20,4 +20,12 @@
 1. You gain trust rating points for every transactions completed
 1. Loose trust ratings points kung naa reklamo sa inyu transactions 
 
-Rate
+# How Trust Rating is scored
+1. 100 points for fb users
+1. 100 points for every month na fb user siya, the longer the fb account, the higher score
+1. Admin can add, subtract trust rating points 
+1. 500 points for a successful transaction
+1. 10 points for a like on a post
+1. - 10 points for a dislike 
+1. - 500 for a failed transaction (bid winner)
+1. - 100 for a failed transaction (seller) 
